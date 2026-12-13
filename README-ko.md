@@ -470,7 +470,6 @@ Awesome Mac
 * [CubicBezier](https://github.com/isaced/CubicBezier) - CubicBezier 생성기. [![][OSS]](https://github.com/isaced/CubicBezier) ![][FREE]
 * [Dash](https://kapeli.com/dash) - API 문서 브라우저 및 코드 스니펫 관리자. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - 딥링크 관리자.
-* [DevDock](https://github.com/Osama-Yusuf/devdock) - Mac에서 실행 중인 개발 서버가 어떤 프로젝트와 터미널 세션에 속하는지 보여주는 개발 서버 및 포트 모니터. [![][OSS]](https://github.com/Osama-Yusuf/devdock) ![][FREE]
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android 에뮬레이터와 기기, iOS 시뮬레이터와 iPhone을 나란히 미러링하고 제어하며 테스트하는 도구. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 모든 개발 서버, 포트, 프로젝트, 컨테이너, 데이터베이스를 보여주고 시작하거나 중지할 수 있는 개발자용 프로세스 및 포트 모니터. [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - 파일 비교 및 병합 도구. ![][FREE]
@@ -488,6 +487,7 @@ Awesome Mac
 * [Helmr](https://neelrocketbots.github.io/helmr/) - 비공개 저장소용 GitHub Actions 셀프 호스티드 러너를 설정하고 감시하며 문제가 생기면 복구하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 빠르고 영리한 오픈 소스 16진수 편집기. [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE]
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - 호스트 파일 관리 설정 창. [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
+* [Hunt](https://github.com/Osama-Yusuf/hunt) - Mac에서 실행 중인 개발 서버가 어떤 프로젝트와 터미널 세션에 속하는지 보여주는 개발 서버 및 포트 모니터. [![][OSS]](https://github.com/Osama-Yusuf/hunt) ![][FREE]
 * [ImHex](https://imhex.werwolv.net/) - 역공학 및 프로그래머를 위한 16진수 편집기. [![OSS][OSS Icon]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - 메타데이터, TestFlight, 리뷰, 분석, 현지화를 관리하는 App Store Connect 도구. [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [JET Pilot](https://jet-pilot.app/) - 여러 클러스터, 네임스페이스, 클라우드 계정을 넘나들며 작업할 수 있는 오픈 소스 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
